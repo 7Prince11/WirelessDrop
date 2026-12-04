@@ -1,0 +1,28 @@
+# Python
+windows/.venv/
+**/__pycache__/
+*.pyc
+
+# React Native
+WirelessDropMobile/node_modules/
+WirelessDropMobile/android/.gradle/
+WirelessDropMobile/android/app/build/
+WirelessDropMobile/android/build/
+WirelessDropMobile/ios/Pods/
+WirelessDropMobile/.bundle/
+WirelessDropMobile/android/app/*.keystore
+ 
+# Secrets
+.env
+*.env
+*.pem
+*.key
+
+# Local tools
+.qodo/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

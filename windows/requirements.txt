@@ -1,0 +1,4 @@
+aiohttp>=3.12,<4
+PySide6-Essentials>=6.8,<7
+zeroconf>=0.148,<1
+ifaddr>=0.2,<1
